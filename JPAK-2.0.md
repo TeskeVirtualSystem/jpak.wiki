@@ -1,0 +1,1 @@
+We now have JPAK 2.0 specification! JPAK 2.0 natively supports new features like AES Encryption.
